@@ -1,0 +1,16 @@
+apt install git-all -y - to install git services
+
+git init - to set as working dir.
+
+git status - stagging area details
+
+git add <filename> - to add file i staging area
+
+git add . - for all files at one time
+
+git commit -m "message" - to add into local repo from staging area
+
+git log - for commit id's
+
+git push origin main - to get files into remote repo from local repo
+
